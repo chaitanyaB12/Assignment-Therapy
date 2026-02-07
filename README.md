@@ -1,36 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dr. Maya Reynolds – Therapy Website (Homepage Clone + Redesign)
 
-## Getting Started
+This project is an internship assignment focused on cloning a homepage layout and redesigning it for an imaginary therapist, **Dr. Maya Reynolds, PsyD**, using a new theme, copy, and imagery.
 
-First, run the development server:
+The goal was to replicate the original structure while applying thoughtful design, responsive behavior, and profile-based content.
+
+---
+
+## ✨ Project Overview
+
+- Homepage layout cloned from Lilac Squarespace template
+- Fully redesigned using a new olive/beige theme
+- All copy rewritten based on Dr. Maya Reynolds’ therapist profile
+- Responsive across desktop and mobile
+- Custom “Our Office” section added
+- Scroll-triggered animations implemented
+- FAQ accordion
+- Sticky navigation
+
+---
+
+## 🛠 Tech Stack
+
+- **Next.js (App Router)**
+- **Tailwind CSS**
+- **Framer Motion** (for scroll animations)
+- Deployed on Vercel
+
+---
+
+## 📦 Features
+
+- Responsive Hero, About, Services, Office, FAQ, CTA, and Footer sections
+- Custom Services cards
+- Accordion-style FAQ
+- Scroll-based fade-in animations
+- Sticky navigation bar
+- SEO-friendly headings with location-based keywords
+- New color palette and typography
+- Custom “Our Office” section
+
+---
+
+## 🚀 Getting Started Locally
+
+Clone the repository:
 
 ```bash
+git clone <your-repo-url>
+cd maya-therapy
+
+Install dependencies:
+npm install
+
+Run the development server:
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+Open:
+http://localhost:3000
 ```
+## 🧠 Assignment Requirements Covered
+#Part 1 – Homepage Clone
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Layout structure and hierarchy replicated
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Responsive design implemented
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Part 2 – Redesign
 
-## Learn More
+New color palette
 
-To learn more about Next.js, take a look at the following resources:
+New typography
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Copy rewritten using therapist profile
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Three services added
 
-## Deploy on Vercel
+SEO keywords included (Anxiety, Trauma, Santa Monica, etc.)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Part 3 – Custom Section
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Added “Our Office” section with supporting copy and imagery
+
+Part 4 – Video Walkthrough
+
+Loom walkthrough recorded demonstrating desktop and mobile views
+
+## 📁 Project Structure
+```
+app/
+  components/
+    Navbar.tsx
+    Hero.tsx
+    About.tsx
+    Services.tsx
+    Office.tsx
+    FAQ.tsx
+    CTA.tsx
+    Footer.tsx
+    FadeInSection.tsx
+  page.tsx
+  globals.css
+
+public/
+  hero.jpg
+  maya.jpg
+  service1.jpg
+  service2.jpg
+  service3.jpg
+  office1.jpg
+  office2.jpg
+  ```
+
+
+## Thank you for reviewing!
+## ✅ After this
+---
+Do these in order:
+
+1. Save `README.md`
+2. Commit it:
+
+```bash
+git add README.md
+git commit -m "Add README"
+git push
