@@ -3,13 +3,13 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="bg-secondary px-6 md:px-8 py-16 md:py-20">
+    <section className="bg-secondary px-6 md:px-8 py-16 md:py-15">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 md:gap-16 items-center">
 
         {/* IMAGE */}
         <div className="relative mx-auto rounded-3xl overflow-hidden
-          w-70 h-95
-          md:w-130 md:h-180
+          w-60 h-85
+          md:w-110 md:h-160
           md:-translate-y-6
         ">
           <Image

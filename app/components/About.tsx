@@ -7,12 +7,12 @@ export default function About() {
 
         {/* IMAGE */}
         <div className="relative mx-auto rounded-3xl overflow-hidden
-          w-70 h-95
-          md:w-130 md:h-180
+          w-60 h-85
+          md:w-110 md:h-180
           md:-translate-y-6
         ">
           <Image
-            src="/maya.jpg"
+            src="/Maya.jpg"
             alt="Dr. Maya Reynolds, licensed clinical psychologist in Santa Monica"
             fill
             className="object-cover"
